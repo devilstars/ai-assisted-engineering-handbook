@@ -63,7 +63,7 @@ You can help by:
 
 You don't need to write an entire article to contribute. A useful observation, a relevant source, a counterexample, or a well-formulated question can be just as valuable.
 
-Open an issue to start a discussion or submit a pull request with your proposed changes.
+Open an issue to start a discussion or submit a pull request with your proposed changes. See the [contribution guidelines](CONTRIBUTING.md) for more details.
 
 The aim is to build a useful, evolving knowledge base shaped by research, practical engineering experience, and open discussion.
 
