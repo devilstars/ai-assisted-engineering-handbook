@@ -12,6 +12,7 @@ Establish evidence of correctness, control delivery risk, and improve feedback a
 - [Delegation and independent agent review](delegation-and-independent-agent-review.md)
 - [Evaluating and updating agent configuration](evaluating-and-updating-agent-configuration.md)
 - [Feedback loops before model selection](feedback-loops-before-model-selection.md)
+- [Formal verification and AI-generated code](formal-verification-and-ai-generated-code.md)
 - [Quality gates and blast-radius control](quality-gates-and-blast-radius-control.md)
 - [Release, verification and recovery](release-verification-and-recovery.md)
 - [Representative configuration regression suites](representative-configuration-regression-suites.md)

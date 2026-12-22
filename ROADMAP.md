@@ -55,6 +55,7 @@ Set up verification early, apply security constraints before granting agents acc
 - [ ] [Delegation and independent agent review](content/verification-and-delivery/delegation-and-independent-agent-review.md)
 - [ ] [Specification self-evaluation and automated evaluation](content/verification-and-delivery/specification-self-evaluation-and-automated-evaluation.md)
 - [ ] [Architectural tests](content/verification-and-delivery/architectural-tests.md)
+- [ ] [Formal verification and AI-generated code](content/verification-and-delivery/formal-verification-and-ai-generated-code.md)
 - [ ] [CI/CD as a loss function](content/verification-and-delivery/ci-cd-as-a-loss-function.md)
 - [ ] [Verification debt](content/verification-and-delivery/verification-debt.md)
 - [ ] [Quality gates and blast-radius control](content/verification-and-delivery/quality-gates-and-blast-radius-control.md)
