@@ -7,6 +7,7 @@ Compare concrete methodologies and tools by their mechanisms, trade-offs, eviden
 ## Articles
 
 - [AI-DLC](ai-dlc.md)
+- [Anthropic Rattle](anthropic-rattle.md)
 - [Augment Cosmos](augment-cosmos.md)
 - [AWS Kiro](aws-kiro.md)
 - [BMAD-METHOD](bmad-method.md)

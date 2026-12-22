@@ -158,3 +158,4 @@ Set up verification early, apply security constraints before granting agents acc
 - [ ] [AI-DLC](content/methods-frameworks-and-tools/ai-dlc.md)
 - [ ] [Augment Cosmos](content/methods-frameworks-and-tools/augment-cosmos.md)
 - [ ] [Gas Town on Gas City](content/methods-frameworks-and-tools/gas-town-on-gas-city.md)
+- [ ] [Anthropic Rattle](content/methods-frameworks-and-tools/anthropic-rattle.md)
